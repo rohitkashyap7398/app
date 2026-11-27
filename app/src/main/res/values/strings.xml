@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TheCodeSpark</string>
+    <string name="company_full_name">TheCodeSpark Technologies Private Limited</string>
+    <string name="tagline_hero">Master Real Coding. Build Real Startups.</string>
+    <string name="helpline_primary">+91 7398839769</string>
+    <string name="helpline_secondary">+91 9548248925</string>
+    <string name="support_email">thecodespark3464@gmail.com</string>
+    <string name="campus_address">23-B, Sector C Indrapuri / Gomti Nagar Campus, Lucknow (UP) - 462023</string>
+    <string name="error_invalid_name">Please enter your full name.</string>
+    <string name="error_invalid_email">Please enter a valid email address.</string>
+    <string name="error_invalid_phone">Please enter a valid 10-digit Indian mobile number.</string>
+    <string name="error_submission_failed">Network unavailable. Opening your email app as a backup.</string>
+    <string name="syllabus_share_chooser">Share or Save Syllabus PDF</string>
+</resources>
